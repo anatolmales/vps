@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+
+## Запускать python3 vless_url_to_06_outbounds.py "vless://..."
 import os
 import sys
 import json
